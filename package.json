@@ -8,12 +8,22 @@
     "node": ">=24"
   },
   "scripts": {
+    "format:check": "prettier --check .",
+    "lint": "oxlint && eslint .",
     "types:check": "tsc --noEmit",
+    "knip": "knip",
     "test": "vitest run"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/node": "24",
+    "eslint": "^10.16.0",
+    "eslint-plugin-oxlint": "^1.97.0",
+    "knip": "^6.55.0",
+    "oxlint": "^1.97.0",
+    "prettier": "^3.10.2",
     "typescript": "^7.0.2",
+    "typescript-eslint": "^8.75.0",
     "vitest": "^5.1.2"
   }
 }
