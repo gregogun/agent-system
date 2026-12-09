@@ -1,0 +1,19 @@
+{
+  "name": "agent-system",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.5.2",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "types:check": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "24",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
