@@ -1,0 +1,20 @@
+pre-commit:
+  parallel: true
+  commands:
+    format:
+      run: pnpm format:check
+    lint:
+      run: pnpm lint
+    types:
+      run: pnpm types:check
+    test:
+      run: pnpm test
+    secrets:
+      run: |
+        command -v gitleaks >/dev/null || { echo "gitleaks is not installed. Install it (brew install gitleaks) and commit again." >&2; exit 1; }
+        gitleaks git --staged --redact --no-banner
+
+commit-msg:
+  commands:
+    commitlint:
+      run: pnpm exec commitlint --edit {1}
